@@ -3,6 +3,16 @@ USE Practice;
 SELECT *
 FROM   dbo.cancer_trials_2020_2024;
 
+--Handling nulls by replacing them with a text
+UPDATE dbo.cancer_trials_2020_2024
+SET    interventions = 'Not Specified'
+WHERE  interventions IS NULL;
+
+UPDATE dbo.cancer_trials_2020_2024
+SET    intervention_types = 'Not Specified'
+WHERE  intervention_types IS NULL;
+
+
 --Sponsor Trial Counts: The Clinical Operations team wants to see top sponsors. Write a query to find the top 5 lead_sponsor organizations that have the highest total count of trials.
 SELECT   TOP 5 lead_sponsor,
                count(lead_sponsor) AS sponsorcount
