@@ -43,3 +43,6 @@ cancer-trials-sql-analysis/
 ├── sql/
 │   └── cancer_trials_analysis.sql     # Formatted production SQL queries with business contexts
 └── README.md                          # Project documentation and summary
+
+## Results
+The results for this project is contained in the 
